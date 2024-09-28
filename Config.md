@@ -19,10 +19,15 @@
   events:
 
   `- 'nightmode'`
+  `- 'speedrun'`
 
-  Play song when nuke starts (uses AudioPlayer which requires the track to be .ogg with a frequency of 48k and monophone)
+  Time in seconds before nuke explodes (ONLY AFFECTS SPEEDRUN EVENT)
 
-  `play_on_nuke_start: false`
+  `ev_speedrun_time: 300`
+
+  Song that plays when nuke starts (ONLY AFFECTS SPEEDRUN EVENT)
+
+  `ev_speedrun_song: 'song+siren.ogg'`
 
   `nuke_song: 'Hi_Fi_Rush_OST_Buzzsaw.ogg'`
 
